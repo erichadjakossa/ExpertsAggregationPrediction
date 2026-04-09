@@ -1,0 +1,1 @@
+# This repository contains R functions to perform predictions using KAO (Kalman recursions Aggregated Online). KAO is a prediction method that aggregates predictions from experts taking into account the underlying self-confidence of each expert.
